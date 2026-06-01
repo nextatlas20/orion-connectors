@@ -1,0 +1,12 @@
+{
+  "service": "lab-sandbox",
+  "owner": "labs",
+  "version": "0.1.0",
+  "controls": [
+    {
+      "id": "poc_review",
+      "required": true,
+      "evidence": "evidence/poc_review.md"
+    }
+  ]
+}
