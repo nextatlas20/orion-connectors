@@ -1,0 +1,22 @@
+{
+  "service": "geo-router",
+  "owner": "maps-infra",
+  "version": "0.8.3",
+  "controls": [
+    {
+      "id": "latency_benchmark",
+      "required": true,
+      "evidence": "evidence/latency.md"
+    },
+    {
+      "id": "failover_drill",
+      "required": true,
+      "evidence": "evidence/failover.md"
+    },
+    {
+      "id": "access_review",
+      "required": true,
+      "evidence": "evidence/access_review.md"
+    }
+  ]
+}
