@@ -1,0 +1,47 @@
+[
+  {
+    "name": "billing-sync",
+    "branch": "connector/billing-sync",
+    "release_cycle": "2026-Q3"
+  },
+  {
+    "name": "crm-bridge",
+    "branch": "connector/crm-bridge",
+    "release_cycle": "2026-Q3"
+  },
+  {
+    "name": "event-relay",
+    "branch": "connector/event-relay",
+    "release_cycle": "2026-Q3"
+  },
+  {
+    "name": "file-vault",
+    "branch": "connector/file-vault",
+    "release_cycle": "2026-Q3"
+  },
+  {
+    "name": "geo-router",
+    "branch": "connector/geo-router",
+    "release_cycle": "2026-Q3"
+  },
+  {
+    "name": "identity-gateway",
+    "branch": "connector/identity-gateway",
+    "release_cycle": "2026-Q3"
+  },
+  {
+    "name": "invoice-render",
+    "branch": "connector/invoice-render",
+    "release_cycle": "2026-Q3"
+  },
+  {
+    "name": "jira-connector",
+    "branch": "connector/jira-connector",
+    "release_cycle": "2026-Q3"
+  },
+  {
+    "name": "kafka-export",
+    "branch": "connector/kafka-export",
+    "release_cycle": "2026-Q3"
+  }
+]
