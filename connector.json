@@ -1,0 +1,22 @@
+{
+  "service": "event-relay",
+  "owner": "streaming",
+  "version": "3.0.2",
+  "controls": [
+    {
+      "id": "throughput_test",
+      "required": true,
+      "evidence": "evidence/throughput_test.md"
+    },
+    {
+      "id": "schema_review",
+      "required": true,
+      "evidence": "evidence/schema_review.md"
+    },
+    {
+      "id": "chaos_test",
+      "required": false,
+      "evidence": "evidence/chaos_test.md"
+    }
+  ]
+}
