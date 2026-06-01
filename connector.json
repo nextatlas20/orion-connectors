@@ -1,0 +1,22 @@
+{
+  "service": "jira-connector",
+  "owner": "collab",
+  "version": "1.4.2",
+  "controls": [
+    {
+      "id": "encryption_at_rest",
+      "required": true,
+      "evidence": "evidence/encryption.md"
+    },
+    {
+      "id": "access_review",
+      "required": true,
+      "evidence": "evidence/access_review.md"
+    },
+    {
+      "id": "threat_model",
+      "required": false,
+      "evidence": "evidence/threat_model.md"
+    }
+  ]
+}
