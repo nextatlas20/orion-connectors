@@ -1,0 +1,22 @@
+{
+  "service": "crm-bridge",
+  "owner": "crm-platform",
+  "version": "1.9.0",
+  "controls": [
+    {
+      "id": "data_residency",
+      "required": true,
+      "evidence": "evidence/data_residency.md"
+    },
+    {
+      "id": "vendor_assessment",
+      "required": true,
+      "evidence": "evidence/vendor_assessment.md"
+    },
+    {
+      "id": "access_review",
+      "required": true,
+      "evidence": "evidence/access_review.md"
+    }
+  ]
+}
