@@ -1,0 +1,22 @@
+{
+  "service": "file-vault",
+  "owner": "storage",
+  "version": "1.2.7",
+  "controls": [
+    {
+      "id": "encryption_at_rest",
+      "required": true,
+      "evidence": "evidence/encryption.md"
+    },
+    {
+      "id": "backup_restore",
+      "required": true,
+      "evidence": "evidence/backup_restore.md"
+    },
+    {
+      "id": "chaos_test",
+      "required": false,
+      "evidence": "evidence/chaos_test.md"
+    }
+  ]
+}
