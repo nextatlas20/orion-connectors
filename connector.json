@@ -1,0 +1,22 @@
+{
+  "service": "billing-sync",
+  "owner": "ledger-core",
+  "version": "2.4.1",
+  "controls": [
+    {
+      "id": "access_review",
+      "required": true,
+      "evidence": "evidence/access_review.md"
+    },
+    {
+      "id": "incident_runbook",
+      "required": true,
+      "evidence": "evidence/incident_runbook.md"
+    },
+    {
+      "id": "chaos_test",
+      "required": false,
+      "evidence": "evidence/chaos_test.md"
+    }
+  ]
+}
