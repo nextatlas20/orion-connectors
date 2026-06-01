@@ -1,0 +1,22 @@
+{
+  "service": "identity-gateway",
+  "owner": "security",
+  "version": "4.1.0",
+  "controls": [
+    {
+      "id": "penetration_test",
+      "required": true,
+      "evidence": "evidence/pentest.md"
+    },
+    {
+      "id": "access_review",
+      "required": true,
+      "evidence": "evidence/access_review.md"
+    },
+    {
+      "id": "threat_model",
+      "required": true,
+      "evidence": "evidence/threat_model.md"
+    }
+  ]
+}
