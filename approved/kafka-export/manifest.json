@@ -1,0 +1,22 @@
+{
+  "service": "kafka-export",
+  "owner": "streaming",
+  "version": "3.1.0",
+  "controls": [
+    {
+      "id": "schema_review",
+      "required": true,
+      "evidence": "evidence/schema_review.md"
+    },
+    {
+      "id": "throughput_test",
+      "required": true,
+      "evidence": "evidence/throughput_test.md"
+    },
+    {
+      "id": "access_review",
+      "required": false,
+      "evidence": "evidence/access_review.md"
+    }
+  ]
+}
